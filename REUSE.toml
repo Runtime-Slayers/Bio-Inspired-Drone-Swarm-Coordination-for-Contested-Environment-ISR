@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Bio-Inspired-Drone-Swarm-Coordination-for-Contested-Environment-ISR"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Bio-Inspired-Drone-Swarm-Coordination-for-Contested-Environment-ISR)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Bio-Inspired-Drone-Swarm-Coordination-for-Contested-Environment-ISR"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
